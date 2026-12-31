@@ -1,0 +1,108 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "clip_id": {
+      "type": "string"
+    },
+    "jab_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "returned",
+        "late_return",
+        "cant_assess"
+      ]
+    },
+    "return_ms": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_start_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "evidence_end_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "guard_point": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "x": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "glove_track": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "at_ms": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "x": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "at_ms",
+          "x",
+          "y"
+        ]
+      }
+    }
+  },
+  "required": [
+    "clip_id",
+    "jab_ms",
+    "outcome",
+    "return_ms",
+    "reason",
+    "evidence_start_ms",
+    "evidence_end_ms",
+    "guard_point",
+    "glove_track"
+  ]
+}

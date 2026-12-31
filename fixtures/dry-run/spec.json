@@ -1,0 +1,17 @@
+{
+  "jab_definition": "A forward lead-glove motion with visible arm extension in a bag-work clip.",
+  "timing_start": "Use the frame of peak visible extension.",
+  "guard_reference": "Use the visible lead-glove position before the jab, relative to the shoulders.",
+  "return_window_ms": 400,
+  "timestamp_tolerance_ms": 150,
+  "outcomes": {
+    "returned": "The glove comes back to the starting guard within the return window.",
+    "late_return": "The visible glove stays away from its starting guard through the return window.",
+    "cant_assess": "The clip lacks enough visible frames to judge the return."
+  },
+  "acceptance_checks": [
+    "Find a labeled jab within the sample timestamp tolerance.",
+    "Keep obscured gloves in can't assess.",
+    "Keep crosses out of the jab timeline."
+  ]
+}
