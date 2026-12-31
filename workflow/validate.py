@@ -74,14 +74,14 @@ def validate_events(data):
         require(returned is None or (milliseconds(returned) and jab <= returned <= end), f"{clip} at {jab} ms: invalid return time.")
         require(reason is None or nonempty(reason), f"{clip} at {jab} ms: invalid reason.")
         guard = event.get("guard_point")
-        track = event.get("glove_track")
+        track = event.get("hand_track")
         require("guard_point" in event and (guard is None or normalized_point(guard)), f"{clip}: invalid guard point.")
-        require(isinstance(track, list), f"{clip}: a jab event needs a glove track array.")
+        require(isinstance(track, list), f"{clip}: a jab event needs a hand track array.")
         previous = start - 1
         for point in track:
-            require(normalized_point(point), f"{clip}: invalid glove position near {jab} ms.")
+            require(normalized_point(point), f"{clip}: invalid hand position near {jab} ms.")
             time = point.get("at_ms")
-            require(milliseconds(time) and previous < time <= end, f"{clip}: invalid glove track timestamp.")
+            require(milliseconds(time) and previous < time <= end, f"{clip}: invalid hand track timestamp.")
             previous = time
         if outcome != "cant_assess":
             require(guard is not None and track, f"{clip}: the guard result needs visible replay evidence.")

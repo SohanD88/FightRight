@@ -1,6 +1,6 @@
 # FightRight
 
-FightRight uses Blood to coordinate four Codex roles for a boxing bag-work review feature. The feature finds lead-hand jabs and flags a slow return to guard so you can replay the evidence.
+FightRight uses Blood to coordinate four Codex roles for a shadowboxing review feature. The feature finds lead-hand jabs and flags a slow return to guard so you can replay the evidence.
 
 ## Run the workflow
 
@@ -20,14 +20,14 @@ Live stages use your Codex CLI model. Set `FIGHTRIGHT_CODEX_MODEL` for a run if 
 
 Copy `fixtures/clips.sample.json` to `fixtures/clips.local.json` for development and to `fixtures/holdout.local.json` for the final check. Use separate videos and IDs in the two files. For each clip, enter its path (absolute or relative to the repository root), lead hand, and reference labels in milliseconds from the start of the clip. Use an empty labels array for a clip that contains no jabs.
 
-Use short fixed-camera clips of one person working on a bag. Label each visible jab as `returned`, `late_return`, or `cant_assess`. Keep personal clips under the ignored `fixtures/local/` directory or outside the checkout. Blood passes the development manifest to the build roles and supplies the final manifest to the verifier.
+Use short, fixed-camera clips of one person shadowboxing with bare hands or gloves. Include some natural movement and other punches. Record the lead hand for each clip. Label each visible jab as `returned`, `late_return`, or `cant_assess`. Keep personal clips under the ignored `fixtures/local/` directory or outside the checkout. Blood passes the development manifest to the build roles and supplies the final manifest to the verifier.
 
 ## Follow the handoffs
 
 1. The **PM** reads `brief.md`. Codex returns `spec.json`, which sets the timing and acceptance rules.
 2. The **tester** turns the spec and development labels into `tests/verify_jab_review.py`.
 3. The **vision developer** builds `vision/analyze.py`. Blood runs it against the development clips and checks `jab-events.json` against the event contract.
-4. The **app developer** uses those events to build `app/review.py`. The replay displays the evidence interval, the starting guard, and the tracked glove when visible.
+4. The **app developer** uses those events to build `app/review.py`. The replay displays the evidence interval, the starting guard, and the tracked lead hand when visible.
 5. **Blood runs the verifier** on the final clips. A failed result stays in the run folder with its clip, timestamp, expected result, and actual result when available. The runner stops on failure so you can review it before restarting.
 
 After a successful live run, use the path printed by Blood to open the replay.

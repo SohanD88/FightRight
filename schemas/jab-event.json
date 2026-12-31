@@ -65,7 +65,7 @@
         }
       ]
     },
-    "glove_track": {
+    "hand_track": {
       "type": "array",
       "items": {
         "type": "object",
@@ -103,6 +103,6 @@
     "evidence_start_ms",
     "evidence_end_ms",
     "guard_point",
-    "glove_track"
+    "hand_track"
   ]
 }

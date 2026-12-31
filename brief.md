@@ -1,7 +1,7 @@
 # Jab and guard return
 
-Review short, fixed-camera videos of one boxer working on a heavy bag. The user supplies the lead hand for each clip. Find lead-hand jabs, compare the lead glove with its visible pre-jab position, and show the frames behind each result.
+Review short, fixed-camera shadowboxing videos of one boxer. Clips can show bare hands or gloves and may include other punches, feints, and footwork. The user supplies the lead hand for each clip. Find lead-hand jabs, compare the lead hand with its visible pre-jab guard relative to the body, and show the frames behind each result.
 
-Use three results: **returned**, **late return**, and **can't assess**. Use **can't assess** when the glove is hidden or leaves the frame, the clip ends too early, or another movement prevents a reliable check. A cross should not be counted as a jab.
+Use three results: **returned**, **late return**, and **can't assess**. Use **can't assess** when the hand is hidden or leaves the frame, the clip ends too early, or movement or a stance change makes the return hard to judge. Include crosses, feints, and footwork as examples where the detector should produce no jab event.
 
-The replay should open at the flagged moment and show the starting guard and the tracked lead glove. Evaluate jab detection separately from wrong late-return flags and unassessable jabs.
+The replay should open at the flagged moment and show the starting guard and the tracked lead hand. Evaluate jab detection separately from wrong late-return flags and unassessable jabs.

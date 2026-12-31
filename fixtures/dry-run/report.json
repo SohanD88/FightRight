@@ -3,25 +3,25 @@
   "summary": "Sample verification report for workflow testing.",
   "checks": [
     {
-      "name": "Visible glove returns on time",
+      "name": "Visible hand returns on time",
       "status": "passed",
-      "clip_id": "bag-01",
+      "clip_id": "shadow-01",
       "timestamp_ms": 4200,
       "expected": "returned",
       "actual": "returned"
     },
     {
-      "name": "Visible glove returns late",
+      "name": "Visible hand returns late",
       "status": "passed",
-      "clip_id": "bag-01",
+      "clip_id": "shadow-01",
       "timestamp_ms": 8150,
       "expected": "late_return",
       "actual": "late_return"
     },
     {
-      "name": "Hidden glove is unassessable",
+      "name": "Hidden hand is unassessable",
       "status": "passed",
-      "clip_id": "bag-01",
+      "clip_id": "shadow-01",
       "timestamp_ms": 12375,
       "expected": "cant_assess",
       "actual": "cant_assess"

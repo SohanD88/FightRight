@@ -1,7 +1,7 @@
 {
   "events": [
     {
-      "clip_id": "bag-01",
+      "clip_id": "shadow-01",
       "jab_ms": 4200,
       "outcome": "returned",
       "return_ms": 4480,
@@ -12,7 +12,7 @@
         "x": 0.48,
         "y": 0.32
       },
-      "glove_track": [
+      "hand_track": [
         {
           "at_ms": 4200,
           "x": 0.65,
@@ -26,7 +26,7 @@
       ]
     },
     {
-      "clip_id": "bag-01",
+      "clip_id": "shadow-01",
       "jab_ms": 8150,
       "outcome": "late_return",
       "return_ms": 8780,
@@ -37,7 +37,7 @@
         "x": 0.48,
         "y": 0.32
       },
-      "glove_track": [
+      "hand_track": [
         {
           "at_ms": 8150,
           "x": 0.65,
@@ -51,15 +51,15 @@
       ]
     },
     {
-      "clip_id": "bag-01",
+      "clip_id": "shadow-01",
       "jab_ms": 12375,
       "outcome": "cant_assess",
       "return_ms": null,
-      "reason": "The lead glove left the frame.",
+      "reason": "The lead hand left the frame.",
       "evidence_start_ms": 12105,
       "evidence_end_ms": 12775,
       "guard_point": null,
-      "glove_track": []
+      "hand_track": []
     }
   ]
 }
