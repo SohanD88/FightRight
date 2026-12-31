@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "jab_definition": { "type": "string" },
+    "timing_start": { "type": "string" },
+    "guard_reference": { "type": "string" },
+    "return_window_ms": { "type": "integer" },
+    "timestamp_tolerance_ms": { "type": "integer" },
+    "outcomes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "returned": { "type": "string" },
+        "late_return": { "type": "string" },
+        "cant_assess": { "type": "string" }
+      },
+      "required": ["returned", "late_return", "cant_assess"]
+    },
+    "acceptance_checks": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["jab_definition", "timing_start", "guard_reference", "return_window_ms", "timestamp_tolerance_ms", "outcomes", "acceptance_checks"]
+}

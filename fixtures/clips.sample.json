@@ -1,0 +1,14 @@
+{
+  "clips": [
+    {
+      "id": "shadow-01",
+      "video": "/absolute/path/to/your/shadowboxing.mp4",
+      "lead_hand": "left",
+      "labels": [
+        { "jab_ms": 4200, "outcome": "returned" },
+        { "jab_ms": 8150, "outcome": "late_return" },
+        { "jab_ms": 12375, "outcome": "cant_assess" }
+      ]
+    }
+  ]
+}

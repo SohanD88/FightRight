@@ -7,3 +7,15 @@
 *.o
 *.obj
 /jab_review
+
+# Local video inputs, run output, and Python files
+/runs/
+/fixtures/*.local.json
+/fixtures/local/
+*.mp4
+*.mov
+*.m4v
+*.webm
+.venv/
+__pycache__/
+.pytest_cache/
