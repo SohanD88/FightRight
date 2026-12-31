@@ -1,0 +1,5 @@
+Package {
+    name: "jab_review"
+    version: "0.1.0"
+    entry: "jab_review.main"
+}
